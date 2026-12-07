@@ -1,0 +1,26 @@
+# Secrets
+secrets/
+kaggle.json
+.env
+*.key
+
+# Raw & large index artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.npz
+data/processed/*.npy
+data/processed/*.pkl
+data/processed/code_corpus.json
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

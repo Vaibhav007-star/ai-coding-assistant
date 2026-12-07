@@ -1,0 +1,49 @@
+{
+  "total_snippets": 18576,
+  "ast_valid_count": 16363,
+  "ast_valid_rate": 0.8809,
+  "median_loc": 9,
+  "median_complexity": 2,
+  "top_imports": [
+    {
+      "name": "random",
+      "count": 842
+    },
+    {
+      "name": "numpy",
+      "count": 785
+    },
+    {
+      "name": "sklearn",
+      "count": 690
+    },
+    {
+      "name": "requests",
+      "count": 656
+    },
+    {
+      "name": "pandas",
+      "count": 567
+    },
+    {
+      "name": "bs4",
+      "count": 423
+    },
+    {
+      "name": "re",
+      "count": 297
+    },
+    {
+      "name": "string",
+      "count": 276
+    },
+    {
+      "name": "json",
+      "count": 261
+    },
+    {
+      "name": "matplotlib",
+      "count": 211
+    }
+  ]
+}
